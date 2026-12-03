@@ -1,0 +1,9 @@
+
+torch
+torchvision
+huggingface_hub
+streamlit
+opencv-python-headless
+Pillow
+numpy
+matplotlib
